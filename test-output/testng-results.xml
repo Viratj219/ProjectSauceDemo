@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-15T01:08:08 IST" name="Suite" finished-at="2026-01-15T01:08:18 IST" duration-ms="9661">
+    <groups>
+      <group name="Master">
+        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" name="verify_login" class="testCases.TC_001_LoginTest"/>
+        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
+        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" name="verify_login" class="testCases.TC_001_LoginTest"/>
+        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
+        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+      </group> <!-- Sanity -->
+    </groups>
+    <test started-at="2026-01-15T01:08:08 IST" name="Test" finished-at="2026-01-15T01:08:18 IST" duration-ms="9661">
+      <class name="testCases.TC_001_LoginTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" started-at="2026-01-15T01:08:08 IST" name="Setup" finished-at="2026-01-15T01:08:10 IST" duration-ms="1908" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" started-at="2026-01-15T01:08:10 IST" name="verify_login" finished-at="2026-01-15T01:08:11 IST" duration-ms="560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" started-at="2026-01-15T01:08:11 IST" name="tearDown" finished-at="2026-01-15T01:08:11 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_001_LoginTest -->
+      <class name="testCases.TC_003_InsideCartTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" started-at="2026-01-15T01:08:13 IST" name="Setup" finished-at="2026-01-15T01:08:14 IST" duration-ms="1250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" started-at="2026-01-15T01:08:14 IST" name="verify_Inside_Cart" finished-at="2026-01-15T01:08:18 IST" duration-ms="3494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Inside_Cart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" started-at="2026-01-15T01:08:18 IST" name="tearDown" finished-at="2026-01-15T01:08:18 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_InsideCartTest -->
+      <class name="testCases.TC_002_AddToCartTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" started-at="2026-01-15T01:08:11 IST" name="Setup" finished-at="2026-01-15T01:08:12 IST" duration-ms="1371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" started-at="2026-01-15T01:08:12 IST" name="verify_AddToCart" finished-at="2026-01-15T01:08:13 IST" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AddToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" started-at="2026-01-15T01:08:13 IST" name="tearDown" finished-at="2026-01-15T01:08:13 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_AddToCartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

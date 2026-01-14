@@ -1,0 +1,35 @@
+2026-01-15 00:06:55 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\SauceDemoProject\master.xml
+
+2026-01-15 00:06:59 INFO  TC_003_InsideCartTest:17 - *****Starting TC_003_InsideCartTest *****
+2026-01-15 00:07:00 INFO  TC_003_InsideCartTest:25 - Entering valid username and password..
+2026-01-15 00:07:00 INFO  TC_003_InsideCartTest:30 - clicked on login button..
+2026-01-15 00:07:00 INFO  TC_003_InsideCartTest:34 - Clicking on Backpack, BikeLight and TShirt
+2026-01-15 00:07:01 INFO  TC_003_InsideCartTest:47 - Clicking on CheckoutItems
+2026-01-15 00:26:33 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\SauceDemoProject\master.xml
+
+2026-01-15 00:26:36 INFO  TC_003_InsideCartTest:17 - *****Starting TC_003_InsideCartTest *****
+2026-01-15 00:26:36 INFO  TC_003_InsideCartTest:25 - Entering valid username and password..
+2026-01-15 00:26:36 INFO  TC_003_InsideCartTest:30 - clicked on login button..
+2026-01-15 00:26:36 INFO  TC_003_InsideCartTest:34 - Clicking on Backpack, BikeLight and TShirt
+2026-01-15 00:26:36 INFO  TC_003_InsideCartTest:47 - Clicking on CheckoutItems
+2026-01-15 00:26:36 INFO  TC_003_InsideCartTest:55 - **** Finished TC_003_InsideCartTest  ****
+2026-01-15 01:08:08 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\SauceDemoProject\master.xml
+
+2026-01-15 01:08:10 INFO  TC_001_LoginTest:16 - *****Starting TC_001_LoginTest *****
+2026-01-15 01:08:10 INFO  TC_001_LoginTest:23 - Entering valid username and password..
+2026-01-15 01:08:11 INFO  TC_001_LoginTest:28 - clicked on login button..
+2026-01-15 01:08:11 INFO  TC_001_LoginTest:43 - **** Finished TC_001_LoginTest  ****
+2026-01-15 01:08:12 INFO  TC_002_AddToCartTest:17 - *****Starting TC_002_AddToCartTest *****
+2026-01-15 01:08:12 INFO  TC_002_AddToCartTest:25 - Entering valid username and password..
+2026-01-15 01:08:13 INFO  TC_002_AddToCartTest:30 - clicked on login button..
+2026-01-15 01:08:13 INFO  TC_002_AddToCartTest:37 - Clicking on Backpack, BikeLight and TShirt
+2026-01-15 01:08:13 INFO  TC_002_AddToCartTest:49 - **** Finished TC_002_AddToCartTest  ****
+2026-01-15 01:08:14 INFO  TC_003_InsideCartTest:17 - *****Starting TC_003_InsideCartTest *****
+2026-01-15 01:08:14 INFO  TC_003_InsideCartTest:25 - Entering valid username and password..
+2026-01-15 01:08:14 INFO  TC_003_InsideCartTest:30 - clicked on login button..
+2026-01-15 01:08:14 INFO  TC_003_InsideCartTest:34 - Clicking on Backpack, BikeLight and TShirt
+2026-01-15 01:08:18 INFO  TC_003_InsideCartTest:48 - Clicking on CheckoutItems
+2026-01-15 01:08:18 INFO  TC_003_InsideCartTest:56 - **** Finished TC_003_InsideCartTest  ****
