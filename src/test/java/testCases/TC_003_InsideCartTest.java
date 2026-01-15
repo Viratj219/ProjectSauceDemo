@@ -1,5 +1,6 @@
 package testCases;
 
+
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
@@ -35,7 +36,11 @@ public class TC_003_InsideCartTest extends BaseClass{
 			atc.clickBackpack();
 			atc.clickBikeLight();
 			atc.clickTShirt();
+			
+			
+			
 			Thread.sleep(3000);
+			
 			atc.ClickingCart();
 			
 			// Cart Page - Actual Validation

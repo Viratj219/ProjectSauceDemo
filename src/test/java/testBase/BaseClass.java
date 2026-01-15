@@ -110,7 +110,7 @@ public class BaseClass {
 	
 	public String randomeNumber()
 	{
-		String generatedString=RandomStringUtils.randomNumeric(10);
+		String generatedString=RandomStringUtils.randomNumeric(6);
 		return generatedString;
 	}
 	

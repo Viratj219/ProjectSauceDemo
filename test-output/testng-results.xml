@@ -1,23 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-15T01:08:08 IST" name="Suite" finished-at="2026-01-15T01:08:18 IST" duration-ms="9661">
+  <suite started-at="2026-01-15T23:07:54 IST" name="Suite" finished-at="2026-01-15T23:09:03 IST" duration-ms="69399">
     <groups>
       <group name="Master">
-        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" name="verify_login" class="testCases.TC_001_LoginTest"/>
-        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
-        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@50468873]" name="verify_login" class="testCases.TC_001_LoginTest"/>
+        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@16c63f5]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
+        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@35229f85]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+        <method signature="TC_004_CheckoutTest.verify_checkout_information()[pri:0, instance:testCases.TC_004_CheckoutTest@6d3c5255]" name="verify_checkout_information" class="testCases.TC_004_CheckoutTest"/>
+        <method signature="TC_005_EndToEndFullProcess.verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@b1712f3]" name="verify_EndToEndProcess" class="testCases.TC_005_EndToEndFullProcess"/>
+        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@1fdf1c5]" name="verify_login" class="testCases.TC_001_LoginTest"/>
+        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@2d96543c]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
+        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@73a2e526]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+        <method signature="TC_004_CheckoutTest.verify_checkout_information()[pri:0, instance:testCases.TC_004_CheckoutTest@7d64e326]" name="verify_checkout_information" class="testCases.TC_004_CheckoutTest"/>
+        <method signature="TC_005_EndToEndFullProcess.verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@13f95696]" name="verify_EndToEndProcess" class="testCases.TC_005_EndToEndFullProcess"/>
       </group> <!-- Master -->
       <group name="Sanity">
-        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" name="verify_login" class="testCases.TC_001_LoginTest"/>
-        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
-        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@50468873]" name="verify_login" class="testCases.TC_001_LoginTest"/>
+        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@16c63f5]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
+        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@35229f85]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+        <method signature="TC_004_CheckoutTest.verify_checkout_information()[pri:0, instance:testCases.TC_004_CheckoutTest@6d3c5255]" name="verify_checkout_information" class="testCases.TC_004_CheckoutTest"/>
+        <method signature="TC_005_EndToEndFullProcess.verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@b1712f3]" name="verify_EndToEndProcess" class="testCases.TC_005_EndToEndFullProcess"/>
+        <method signature="TC_001_LoginTest.verify_login()[pri:0, instance:testCases.TC_001_LoginTest@1fdf1c5]" name="verify_login" class="testCases.TC_001_LoginTest"/>
+        <method signature="TC_002_AddToCartTest.verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@2d96543c]" name="verify_AddToCart" class="testCases.TC_002_AddToCartTest"/>
+        <method signature="TC_003_InsideCartTest.verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@73a2e526]" name="verify_Inside_Cart" class="testCases.TC_003_InsideCartTest"/>
+        <method signature="TC_004_CheckoutTest.verify_checkout_information()[pri:0, instance:testCases.TC_004_CheckoutTest@7d64e326]" name="verify_checkout_information" class="testCases.TC_004_CheckoutTest"/>
+        <method signature="TC_005_EndToEndFullProcess.verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@13f95696]" name="verify_EndToEndProcess" class="testCases.TC_005_EndToEndFullProcess"/>
       </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC_005_EndToEndFullProcess.verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@b1712f3]" name="verify_EndToEndProcess" class="testCases.TC_005_EndToEndFullProcess"/>
+        <method signature="TC_005_EndToEndFullProcess.verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@13f95696]" name="verify_EndToEndProcess" class="testCases.TC_005_EndToEndFullProcess"/>
+      </group> <!-- Regression -->
     </groups>
-    <test started-at="2026-01-15T01:08:08 IST" name="Test" finished-at="2026-01-15T01:08:18 IST" duration-ms="9661">
-      <class name="testCases.TC_001_LoginTest">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" started-at="2026-01-15T01:08:08 IST" name="Setup" finished-at="2026-01-15T01:08:10 IST" duration-ms="1908" status="PASS">
+    <test started-at="2026-01-15T23:07:54 IST" name="chrometest" finished-at="2026-01-15T23:08:29 IST" duration-ms="35279">
+      <class name="testCases.TC_005_EndToEndFullProcess">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_005_EndToEndFullProcess@b1712f3]" started-at="2026-01-15T23:08:15 IST" name="Setup" finished-at="2026-01-15T23:08:16 IST" duration-ms="1307" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -33,17 +51,43 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="verify_login()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" started-at="2026-01-15T01:08:10 IST" name="verify_login" finished-at="2026-01-15T01:08:11 IST" duration-ms="560" status="PASS">
+        <test-method signature="verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@b1712f3]" started-at="2026-01-15T23:08:16 IST" name="verify_EndToEndProcess" finished-at="2026-01-15T23:08:29 IST" duration-ms="13136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_EndToEndProcess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@b1712f3]" started-at="2026-01-15T23:08:29 IST" name="tearDown" finished-at="2026-01-15T23:08:29 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_005_EndToEndFullProcess -->
+      <class name="testCases.TC_001_LoginTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_LoginTest@50468873]" started-at="2026-01-15T23:07:54 IST" name="Setup" finished-at="2026-01-15T23:07:56 IST" duration-ms="1677" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC_001_LoginTest@50468873]" started-at="2026-01-15T23:07:56 IST" name="verify_login" finished-at="2026-01-15T23:07:56 IST" duration-ms="570" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_LoginTest@331acdad]" started-at="2026-01-15T01:08:11 IST" name="tearDown" finished-at="2026-01-15T01:08:11 IST" duration-ms="152" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_LoginTest@50468873]" started-at="2026-01-15T23:07:56 IST" name="tearDown" finished-at="2026-01-15T23:07:56 IST" duration-ms="161" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC_001_LoginTest -->
-      <class name="testCases.TC_003_InsideCartTest">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" started-at="2026-01-15T01:08:13 IST" name="Setup" finished-at="2026-01-15T01:08:14 IST" duration-ms="1250" status="PASS">
+      <class name="testCases.TC_004_CheckoutTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_004_CheckoutTest@6d3c5255]" started-at="2026-01-15T23:08:03 IST" name="Setup" finished-at="2026-01-15T23:08:05 IST" duration-ms="1330" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -59,17 +103,43 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" started-at="2026-01-15T01:08:14 IST" name="verify_Inside_Cart" finished-at="2026-01-15T01:08:18 IST" duration-ms="3494" status="PASS">
+        <test-method signature="verify_checkout_information()[pri:0, instance:testCases.TC_004_CheckoutTest@6d3c5255]" started-at="2026-01-15T23:08:05 IST" name="verify_checkout_information" finished-at="2026-01-15T23:08:14 IST" duration-ms="9856" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_checkout_information -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_004_CheckoutTest@6d3c5255]" started-at="2026-01-15T23:08:14 IST" name="tearDown" finished-at="2026-01-15T23:08:15 IST" duration-ms="155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_004_CheckoutTest -->
+      <class name="testCases.TC_003_InsideCartTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_InsideCartTest@35229f85]" started-at="2026-01-15T23:07:58 IST" name="Setup" finished-at="2026-01-15T23:08:00 IST" duration-ms="1244" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@35229f85]" started-at="2026-01-15T23:08:00 IST" name="verify_Inside_Cart" finished-at="2026-01-15T23:08:03 IST" duration-ms="3576" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_Inside_Cart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_InsideCartTest@59b38691]" started-at="2026-01-15T01:08:18 IST" name="tearDown" finished-at="2026-01-15T01:08:18 IST" duration-ms="160" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_InsideCartTest@35229f85]" started-at="2026-01-15T23:08:03 IST" name="tearDown" finished-at="2026-01-15T23:08:03 IST" duration-ms="171" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC_003_InsideCartTest -->
       <class name="testCases.TC_002_AddToCartTest">
-        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" started-at="2026-01-15T01:08:11 IST" name="Setup" finished-at="2026-01-15T01:08:12 IST" duration-ms="1371" status="PASS">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_AddToCartTest@16c63f5]" started-at="2026-01-15T23:07:56 IST" name="Setup" finished-at="2026-01-15T23:07:58 IST" duration-ms="1276" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -85,15 +155,147 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Setup -->
-        <test-method signature="verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" started-at="2026-01-15T01:08:12 IST" name="verify_AddToCart" finished-at="2026-01-15T01:08:13 IST" duration-ms="428" status="PASS">
+        <test-method signature="verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@16c63f5]" started-at="2026-01-15T23:07:58 IST" name="verify_AddToCart" finished-at="2026-01-15T23:07:58 IST" duration-ms="434" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_AddToCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_AddToCartTest@5dd1c9f2]" started-at="2026-01-15T01:08:13 IST" name="tearDown" finished-at="2026-01-15T01:08:13 IST" duration-ms="141" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_AddToCartTest@16c63f5]" started-at="2026-01-15T23:07:58 IST" name="tearDown" finished-at="2026-01-15T23:07:58 IST" duration-ms="151" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC_002_AddToCartTest -->
-    </test> <!-- Test -->
+    </test> <!-- chrometest -->
+    <test started-at="2026-01-15T23:08:29 IST" name="edgetest" finished-at="2026-01-15T23:09:03 IST" duration-ms="34098">
+      <class name="testCases.TC_005_EndToEndFullProcess">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_005_EndToEndFullProcess@13f95696]" started-at="2026-01-15T23:08:48 IST" name="Setup" finished-at="2026-01-15T23:08:50 IST" duration-ms="1269" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_EndToEndProcess()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@13f95696]" started-at="2026-01-15T23:08:50 IST" name="verify_EndToEndProcess" finished-at="2026-01-15T23:09:03 IST" duration-ms="13385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_EndToEndProcess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_005_EndToEndFullProcess@13f95696]" started-at="2026-01-15T23:09:03 IST" name="tearDown" finished-at="2026-01-15T23:09:03 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_005_EndToEndFullProcess -->
+      <class name="testCases.TC_001_LoginTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_001_LoginTest@1fdf1c5]" started-at="2026-01-15T23:08:29 IST" name="Setup" finished-at="2026-01-15T23:08:31 IST" duration-ms="1264" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC_001_LoginTest@1fdf1c5]" started-at="2026-01-15T23:08:31 IST" name="verify_login" finished-at="2026-01-15T23:08:31 IST" duration-ms="434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_LoginTest@1fdf1c5]" started-at="2026-01-15T23:08:31 IST" name="tearDown" finished-at="2026-01-15T23:08:31 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_001_LoginTest -->
+      <class name="testCases.TC_004_CheckoutTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_004_CheckoutTest@7d64e326]" started-at="2026-01-15T23:08:37 IST" name="Setup" finished-at="2026-01-15T23:08:38 IST" duration-ms="1016" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_checkout_information()[pri:0, instance:testCases.TC_004_CheckoutTest@7d64e326]" started-at="2026-01-15T23:08:38 IST" name="verify_checkout_information" finished-at="2026-01-15T23:08:48 IST" duration-ms="9792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_checkout_information -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_004_CheckoutTest@7d64e326]" started-at="2026-01-15T23:08:48 IST" name="tearDown" finished-at="2026-01-15T23:08:48 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_004_CheckoutTest -->
+      <class name="testCases.TC_003_InsideCartTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_InsideCartTest@73a2e526]" started-at="2026-01-15T23:08:33 IST" name="Setup" finished-at="2026-01-15T23:08:34 IST" duration-ms="1066" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_Inside_Cart()[pri:0, instance:testCases.TC_003_InsideCartTest@73a2e526]" started-at="2026-01-15T23:08:34 IST" name="verify_Inside_Cart" finished-at="2026-01-15T23:08:37 IST" duration-ms="3515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Inside_Cart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_InsideCartTest@73a2e526]" started-at="2026-01-15T23:08:37 IST" name="tearDown" finished-at="2026-01-15T23:08:37 IST" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_InsideCartTest -->
+      <class name="testCases.TC_002_AddToCartTest">
+        <test-method is-config="true" signature="Setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_002_AddToCartTest@2d96543c]" started-at="2026-01-15T23:08:31 IST" name="Setup" finished-at="2026-01-15T23:08:32 IST" duration-ms="1063" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="verify_AddToCart()[pri:0, instance:testCases.TC_002_AddToCartTest@2d96543c]" started-at="2026-01-15T23:08:32 IST" name="verify_AddToCart" finished-at="2026-01-15T23:08:33 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AddToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_AddToCartTest@2d96543c]" started-at="2026-01-15T23:08:33 IST" name="tearDown" finished-at="2026-01-15T23:08:33 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_AddToCartTest -->
+    </test> <!-- edgetest -->
   </suite> <!-- Suite -->
 </testng-results>
